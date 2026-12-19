@@ -1,57 +1,107 @@
-<h2 align="left">Bem vindo ao meu perfil 👋! Sou Lucas Bonavina, Desenvolvedor Full-Stack & IA Engineer</h2>
-<p align="left">
-  Desenvolvedor full-stack com 8+ anos de experiência construindo sistemas web escaláveis, liderando times de desenvolvimento e entregando produtos em produção. Movido a café ☕, jogos 🎮 e supervisionado por 3 gatos: Eevee, Tommy & Ginger 🐱
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="Lucas Bonavina: Full-Stack Developer e AI Engineer, criador do Taskletto" src="./assets/banner-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://taskletto.app"><img src="https://img.shields.io/badge/Taskletto-taskletto.app-EA6E29?style=flat-square&labelColor=2D1405" alt="Taskletto" /></a>
+  <a href="https://www.linkedin.com/in/lbonavina/"><img src="https://img.shields.io/badge/LinkedIn-lbonavina-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=2D1405" alt="LinkedIn" /></a>
+  <a href="https://blog.lucasbonavina.win"><img src="https://img.shields.io/badge/Blog-lucasbonavina.win-FF8D48?style=flat-square&logo=hashnode&logoColor=white&labelColor=2D1405" alt="Blog" /></a>
+  <a href="https://lbonavina.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-lbonavina.github.io-FBF6EE?style=flat-square&logo=github&logoColor=white&labelColor=2D1405" alt="Portfólio" /></a>
+  <a href="https://ko-fi.com/lbonavina"><img src="https://img.shields.io/badge/Ko--fi-apoie-FF5E5B?style=flat-square&logo=kofi&logoColor=white&labelColor=2D1405" alt="Ko-fi" /></a>
 </p>
-###
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="30" alt="laravel" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" alt="vue" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="30" alt="aws" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="30" alt="redis" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" alt="nginx" />
-</div>
-###
 
-### 🚀 Projeto em destaque
+## Sobre mim
 
-[![Taskletto](https://img.shields.io/badge/Taskletto-Gerenciador_de_Tarefas_Desktop-ff914d?style=for-the-badge&logo=github&logoColor=white)](https://lbonavina.github.io/taskletto)
+Sou desenvolvedor full-stack há mais de 8 anos. Já liderei times, cuidei de infraestrutura e coloquei muito sistema web em produção. Hoje meu tempo vai quase todo para o **Taskletto**, um produto que eu toco de ponta a ponta: backend, apps, IA, pagamentos, lojas e marketing.
 
-> App desktop gratuito para gerenciar tarefas e notas — feito com Laravel, NativePHP e Tiptap.
+- 🔭 Trabalhando no **[Taskletto 3](https://taskletto.app)**: notas, tarefas e reuniões com IA, na web, no Windows e no Android
+- 🤖 Interesse atual: IA aplicada a produto (transcrição, geração de atas, agentes e servidores **MCP**)
+- 🛠️ Do PHP/Laravel ao Python/FastAPI, React e Tauri, com Docker e cloud por baixo
+- ☕ Movido a café e jogos, supervisionado por 3 gatos: Eevee, Tommy e Ginger 🐱
 
-###
+## 🚀 Taskletto
 
-###
-<div align="left">
-  <a href="https://www.linkedin.com/in/lbonavina/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" />
+<p>
+  <a href="https://taskletto.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/taskletto/logo-dark.svg">
+      <img alt="Taskletto" src="./assets/taskletto/logo-light.svg" height="44">
+    </picture>
   </a>
-  <a href="https://lbonavina.github.io/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portf%C3%B3lio&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="35" />
-  </a>
-  <a href="https://blog.lucasbonavina.win" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Blog&logo=hashnode&label=&color=2962FF&logoColor=white&style=for-the-badge" height="35" />
-  </a>
-  <a href="https://lbonavina.github.io/taskletto" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Taskletto&logo=windows&label=&color=ff914d&logoColor=white&style=for-the-badge" height="35" />
-  </a>
-  <a href="https://ko-fi.com/lbonavina" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Ko-fi&logo=kofi&label=&color=FF5E5B&logoColor=white&style=for-the-badge" height="35" />
-  </a>
-</div>
-<br clear="both">
+</p>
+
+**Suas reuniões viram notas e tarefas, sozinhas.** O Taskletto junta notas, tarefas e reuniões num lugar só: você grava a reunião e a IA entrega a ata com decisões, próximos passos e as tarefas já criadas.
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/taskletto/tour-recording.webp" alt="Gravação de reunião com itens de ação virando tarefas" /></td>
+    <td width="50%"><img src="./assets/taskletto/tour-meeting.webp" alt="Ata de reunião com a transcrição ao lado" /></td>
+  </tr>
+  <tr>
+    <td><b>🎙️ Grave a reunião</b>: ao parar, a IA junta suas anotações com a transcrição, escreve a ata e sugere as tarefas</td>
+    <td><b>🗣️ Transcrição</b>: quem falou o quê e em que momento, com busca na conversa e perguntas à IA sobre a reunião</td>
+  </tr>
+  <tr>
+    <td><img src="./assets/taskletto/tour-kanban.webp" alt="Tarefas em Kanban" /></td>
+    <td><img src="./assets/taskletto/tour-notes.webp" alt="Editor de notas" /></td>
+  </tr>
+  <tr>
+    <td><b>✅ Tarefas</b>: Kanban, lista, cards e calendário, com prazos, recorrência, lembretes, subtarefas e responsáveis</td>
+    <td><b>📝 Notas</b>: editor com cadernos, modelos, histórico de versões, quadros de desenho e compartilhamento com o time</td>
+  </tr>
+</table>
+
+🔌 E conecta com a IA que você já usa: um servidor **MCP** com OAuth 2.1 deixa o Claude, o ChatGPT e o Gemini lerem e criarem suas notas e tarefas.
+
+<p>
+  <a href="https://taskletto.app"><img src="https://img.shields.io/badge/Web-taskletto.app-EA6E29?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" /></a>
+  <a href="https://apps.microsoft.com/detail/9P758C8BQTWK"><img src="https://img.shields.io/badge/Windows-Microsoft_Store-2D1405?style=for-the-badge" alt="Microsoft Store" /></a>
+  <img src="https://img.shields.io/badge/Android-em_breve-2D1405?style=for-the-badge&logo=android&logoColor=white" alt="Android em breve" />
+  <a href="https://github.com/lbonavina/taskletto-releases/releases/latest"><img src="https://img.shields.io/github/v/release/lbonavina/taskletto-releases?style=for-the-badge&label=vers%C3%A3o&color=FF8D48&labelColor=2D1405" alt="Última versão" /></a>
+</p>
+
+<details>
+<summary><b>Como é feito por dentro</b></summary>
+<br>
+
+| Camada | Stack |
+|---|---|
+| Frontend | React 19, TypeScript, Vite, Tailwind v4, Zustand, Tiptap 3, Excalidraw |
+| Apps | Tauri 2 (Windows e Android), widgets e gravação em segundo plano |
+| Backend | Python, FastAPI, SQLAlchemy 2 (async), Pydantic v2, PostgreSQL |
+| IA | Transcrição com identificação de falantes, geração de atas e servidor MCP (OAuth 2.1, DCR e CIMD) |
+| Operação | Docker, Nginx, GitHub Actions (testes, varredura de segurança e release multiplataforma), Web Push e FCM |
+
+O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório original](https://github.com/lbonavina/taskletto) continua aberto) e foi reescrito do zero na versão 3.
+
+</details>
+
+## 🧰 Tecnologias
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,python,fastapi,ts,react,vue,nodejs,tailwind,tauri&theme=dark&perline=10">
+    <img alt="PHP, Laravel, Python, FastAPI, TypeScript, React, Vue, Node.js, Tailwind, Tauri" src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,ts,react,vue,nodejs,tailwind,tauri&theme=light&perline=10">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,nginx,aws,linux,githubactions,wordpress&theme=dark&perline=10">
+    <img alt="PostgreSQL, MySQL, Redis, Docker, Nginx, AWS, Linux, GitHub Actions, WordPress" src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,nginx,aws,linux,githubactions,wordpress&theme=light&perline=10">
+  </picture>
+</p>
+
+## 📂 Outros projetos
+
+| Projeto | O que é |
+|---|---|
+| [**zapulse**](https://github.com/lbonavina/zapulse) | API REST leve para enviar mensagens no WhatsApp via QR code, sem conta Business |
+| [**moodlog**](https://github.com/lbonavina/moodlog) | Registro de humor simples, em Vue |
+| [**taskletto (v1/v2)**](https://github.com/lbonavina/taskletto) | A primeira versão do Taskletto, em Laravel + NativePHP + Tiptap |
+
+## 🐍 Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbonavina/lbonavina/output/snake-dark.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/lbonavina/lbonavina/output/snake.svg">
+</picture>

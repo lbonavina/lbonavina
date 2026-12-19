@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
 
 jobs:
   generate:
@@ -11,9 +17,11 @@ jobs:
     steps:
       - uses: Platane/snk@v3
         with:
-          github_user_name: lbonavina
-          outputs: dist/snake.svg
-      - uses: crazy-max/ghaction-github-pages@v3
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#EA6E29&color_dots=#F7E8D4,#FCD3B4,#FFAD7A,#EA6E29,#C2531B
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FF8D48&color_dots=#2D1405,#5C2A0E,#9A4517,#EA6E29,#FF8D48
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
