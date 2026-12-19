@@ -127,7 +127,7 @@ O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório
   </tr>
   <tr>
     <td><b>IA</b></td>
-    <td><img src="https://img.shields.io/badge/Gemini-2D1405?style=for-the-badge&logo=googlegemini&logoColor=FF8D48" alt="Gemini" height="28"> <img src="https://img.shields.io/badge/Whisper-2D1405?style=for-the-badge" alt="Whisper" height="28"> <img src="https://img.shields.io/badge/Claude-2D1405?style=for-the-badge&logo=claude&logoColor=FF8D48" alt="Claude" height="28"> <img src="https://img.shields.io/badge/MCP-2D1405?style=for-the-badge&logo=modelcontextprotocol&logoColor=FF8D48" alt="MCP" height="28"></td>
+    <td><img src="https://img.shields.io/badge/Gemini-2D1405?style=for-the-badge&logo=googlegemini&logoColor=FF8D48" alt="Gemini" height="28"> <img src="https://img.shields.io/badge/Groq-2D1405?style=for-the-badge" alt="Groq" height="28"> <img src="https://img.shields.io/badge/Claude-2D1405?style=for-the-badge&logo=claude&logoColor=FF8D48" alt="Claude" height="28"> <img src="https://img.shields.io/badge/MCP-2D1405?style=for-the-badge&logo=modelcontextprotocol&logoColor=FF8D48" alt="MCP" height="28"></td>
   </tr>
 </table>
 
