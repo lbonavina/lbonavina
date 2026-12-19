@@ -79,17 +79,57 @@ O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório
 
 ## 🧰 Tecnologias
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,python,fastapi,ts,react,vue,nodejs,tailwind,tauri&theme=dark&perline=10">
-    <img alt="PHP, Laravel, Python, FastAPI, TypeScript, React, Vue, Node.js, Tailwind, Tauri" src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,ts,react,vue,nodejs,tailwind,tauri&theme=light&perline=10">
-  </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,nginx,aws,linux,githubactions,wordpress&theme=dark&perline=10">
-    <img alt="PostgreSQL, MySQL, Redis, Docker, Nginx, AWS, Linux, GitHub Actions, WordPress" src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,nginx,aws,linux,githubactions,wordpress&theme=light&perline=10">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td><b>Linguagens</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,php,ts,js,bash,html,css&theme=dark">
+        <img alt="Python, PHP, TypeScript, JavaScript, Bash, HTML, CSS" src="https://skillicons.dev/icons?i=python,php,ts,js,bash,html,css&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,laravel,nodejs,wordpress&theme=dark">
+        <img alt="FastAPI, Laravel, Node.js, WordPress" src="https://skillicons.dev/icons?i=fastapi,laravel,nodejs,wordpress&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Front & apps</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vue,tailwind,vite,tauri&theme=dark">
+        <img alt="React, Vue, Tailwind, Vite, Tauri" src="https://skillicons.dev/icons?i=react,vue,tailwind,vite,tauri&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Dados</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite&theme=dark">
+        <img alt="PostgreSQL, MySQL, Redis, SQLite" src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra & DevOps</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,ubuntu,aws,nginx,githubactions,git&theme=dark">
+        <img alt="Docker, Linux, Ubuntu, AWS, Nginx, GitHub Actions, Git" src="https://skillicons.dev/icons?i=docker,linux,ubuntu,aws,nginx,githubactions,git&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>IA</b></td>
+    <td><img src="https://img.shields.io/badge/Gemini-2D1405?style=for-the-badge&logo=googlegemini&logoColor=FF8D48" alt="Gemini" height="28"> <img src="https://img.shields.io/badge/Whisper-2D1405?style=for-the-badge" alt="Whisper" height="28"> <img src="https://img.shields.io/badge/Claude-2D1405?style=for-the-badge&logo=claude&logoColor=FF8D48" alt="Claude" height="28"> <img src="https://img.shields.io/badge/MCP-2D1405?style=for-the-badge&logo=modelcontextprotocol&logoColor=FF8D48" alt="MCP" height="28"></td>
+  </tr>
+</table>
 
 ## 📂 Outros projetos
 
