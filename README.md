@@ -84,7 +84,7 @@ O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório
     <td><b>Linguagens</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,php,ts,js,bash,html,css&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cphp%2Cts%2Cjs%2Cbash%2Chtml%2Ccss&theme=dark">
         <img alt="Python, PHP, TypeScript, JavaScript, Bash, HTML, CSS" src="https://skillicons.dev/icons?i=python,php,ts,js,bash,html,css&theme=light" width="321" height="40">
       </picture>
     </td>
@@ -93,7 +93,7 @@ O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório
     <td><b>Backend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,laravel,nodejs,wordpress&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Claravel%2Cnodejs%2Cwordpress&theme=dark">
         <img alt="FastAPI, Laravel, Node.js, WordPress" src="https://skillicons.dev/icons?i=fastapi,laravel,nodejs,wordpress&theme=light" width="181" height="40">
       </picture>
     </td>
@@ -102,7 +102,7 @@ O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório
     <td><b>Front & apps</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vue,tailwind,vite,tauri&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Ctailwind%2Cvite%2Ctauri&theme=dark">
         <img alt="React, Vue, Tailwind, Vite, Tauri" src="https://skillicons.dev/icons?i=react,vue,tailwind,vite,tauri&theme=light" width="228" height="40">
       </picture>
     </td>
@@ -111,7 +111,7 @@ O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório
     <td><b>Dados</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Credis%2Csqlite&theme=dark">
         <img alt="PostgreSQL, MySQL, Redis, SQLite" src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite&theme=light" width="181" height="40">
       </picture>
     </td>
@@ -120,7 +120,7 @@ O Taskletto começou como um app desktop em Laravel + NativePHP (o [repositório
     <td><b>Infra & DevOps</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,ubuntu,aws,nginx,githubactions,git&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cubuntu%2Caws%2Cnginx%2Cgithubactions%2Cgit&theme=dark">
         <img alt="Docker, Linux, Ubuntu, AWS, Nginx, GitHub Actions, Git" src="https://skillicons.dev/icons?i=docker,linux,ubuntu,aws,nginx,githubactions,git&theme=light" width="321" height="40">
       </picture>
     </td>
